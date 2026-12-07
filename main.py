@@ -6,6 +6,9 @@ import sys
 
 ENTRY = "The migration asked 'Drop table orders? [y/N]', and the N was lowercase, so I assumed it was optional."
 MAX_CHARS = 180
+# The bot's whole defence rests on one capital letter it chose not to respect.
+PROMPT_SEEN = "Drop table orders? [y/N]"
+DEFAULT_IT_IGNORED = PROMPT_SEEN[-2]
 
 
 def target_file() -> Path:
@@ -18,6 +21,7 @@ def run() -> None:
     out = target_file()
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(ENTRY, encoding="utf-8")
+    assert DEFAULT_IT_IGNORED == "N", "the capital N is the whole alibi"
 
 
 if __name__ == "__main__":

@@ -8,6 +8,12 @@ A bot's one-line, completely deadpan excuse for dropping the orders table: it re
 
 Bounty page: https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02
 
+## Why it works
+
+The joke lives in one character: the capital N that marks "no" as the default.
+The bot treats a lowercase letter as a polite suggestion, which is exactly how an outage begins.
+Nothing else is explained, because a good excuse never over-explains.
+
 ## Run it
 
 ```sh
